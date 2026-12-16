@@ -467,6 +467,9 @@ curl http://127.0.0.1/api/v1/health
 - [docs/grading-and-analytics-plan.md](docs/grading-and-analytics-plan.md) — 批改与学情实施方案
 - [docs/teaching-warmup-flicker-fix.md](docs/teaching-warmup-flicker-fix.md) — 助教预热与刷新闪烁修复方案（含部署联调清单）
 
+**答辩**
+- [docs/project-defense.md](docs/project-defense.md) — 项目答辩稿（团队版）：背景/架构/功能职责/亮点/问题/量化/追问/边界/价值闭环
+
 **子项目**
 - [admin-console/README.md](admin-console/README.md) — 独立后台管理系统（FR-025~035）
 - [frontend/README.md](frontend/README.md) — 主前端页面与联调说明
