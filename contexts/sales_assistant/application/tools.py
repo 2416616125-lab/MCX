@@ -612,7 +612,11 @@ class ToolSession:
                 )
             )
             else None,
-            canLeaveContact=self.can_invite_contact
+            canLeaveContact=(self.can_invite_contact or bool(
+                self.duration_reply
+                and len(self.courses) == 1
+                and self.courses[0].courseId in self.focus.invitedCourseIds
+                and self._contact_allowed()))
             and not self.pending_contact
             and not self.handoff_recorded,
             retryable=bool(

@@ -23,6 +23,8 @@ export const directionThemes = new Map([
   }],
 ]);
 
+export const courseJob = (course) => course.job || "其他";
+
 // Keep a course browsable even when its old subject ID no longer appears in the directory.
 export function groupCourses(catalog) {
   const groups = new Map([...directionThemes.keys()].map(name => [name, []]));
@@ -35,7 +37,7 @@ export function groupCourses(catalog) {
   for (const [direction, items] of groups) {
     if (!items.length) continue;
     const theme = directionThemes.get(direction);
-    const jobs = [...new Set(items.map(course => course.job).filter(Boolean))];
+    const jobs = [...new Set(items.map(courseJob))];
     directions.push({
       name: direction || "其他课程", unclassified: !direction, items, jobs,
       id: "general", english: "Courses",

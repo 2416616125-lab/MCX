@@ -1611,6 +1611,8 @@ def test_single_course_category_still_requires_active_selection_before_attaching
     if choose:
         picked = body(_click(client, result["table"], "JavaSE 第一部分"))
         assert picked["canLeaveContact"] and "填写联系方式" in picked["answer"]
+        followed = body(send(client, "多久能学完？", key="duration-followup"))
+        assert followed["canLeaveContact"] and "每天" in followed["answer"]
     _model_outage(client)
     assert body(submit_contact(client, {"name": "林小雨", "wechat": "Hello_001"}))["leadCaptured"]
     with Session(db_engine) as db:

@@ -1,6 +1,6 @@
 import { salesCourses } from "./sales-courses.js";
 import { courseCover } from "./course-cover.js";
-import { groupCourses } from "./course-catalog.js";
+import { courseJob, groupCourses } from "./course-catalog.js";
 import { courseMotion } from "./landing-motion.js";
 import { courseDuration, enableBackdropClose, escape, icon } from "./ui.js";
 
@@ -67,7 +67,7 @@ export function mountCourseShowcase(root, { onDetailClose, reducedMotion }) {
       ${escape(name)}
     </button>`).join("");
 
-  const filtered = () => current.job ? current.items.filter(course => course.job === current.job) : current.items;
+  const filtered = () => current.job ? current.items.filter(course => courseJob(course) === current.job) : current.items;
 
   function renderPage() {
     const items = filtered();

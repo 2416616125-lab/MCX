@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { groupCourses } from "./course-catalog.js";
+import { courseJob, groupCourses } from "./course-catalog.js";
 import { courseCover, purchasedCourseCover } from "./course-cover.js";
 import { practiceChapters } from "./practice-selection.js";
 import { salesCourses } from "./sales-courses.js";
@@ -11,7 +11,7 @@ test("公开课程按方向和二级分类分组，每门课仅出现一次", ()
   const groups = groupCourses(salesCourses);
   assert.deepEqual(groups.flatMap(g => g.items.map(c => c.id)).sort(), salesCourses.map(c => c.id).sort());
   for (const group of groups) {
-    assert.deepEqual(group.jobs, [...new Set(group.items.map(item => item.job).filter(Boolean))]);
+    assert.deepEqual(group.jobs, [...new Set(group.items.map(item => item.job || "其他"))]);
     assert.ok(group.intro);
     assert.ok(group.items.every(course => (course.direction || "其他课程") === group.name));
   }
@@ -26,7 +26,9 @@ test("缺少二级分类仍保留所属方向，缺少一级方向可从其他�
   const [ai, other] = groupCourses(courses);
   assert.equal(ai.name, "人工智能");
   assert.deepEqual(ai.items, courses.slice(0, 2));
-  assert.deepEqual(ai.jobs, ["大模型应用开发岗"]);
+  assert.deepEqual(ai.jobs, ["其他", "大模型应用开发岗"]);
+  assert.deepEqual(ai.items.filter(c => courseJob(c) === "其他"), [courses[0]]);
+  assert.deepEqual(ai.items.filter(c => courseJob(c) === "大模型应用开发岗"), [courses[1]]);
   assert.equal(other.name, "其他课程");
   assert.deepEqual(other.items, [courses[2]]);
   assert.deepEqual(groupCourses([]), []);
