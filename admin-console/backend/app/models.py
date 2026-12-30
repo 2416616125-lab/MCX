@@ -1,6 +1,6 @@
 """引用原项目的 SQLAlchemy 模型（只读引用，不修改原项目）。
 
-把 ai-assistant-platform 加入 sys.path 后直接导入其模型，保证表名、
+把 PengYan-Enterprise-Training-Platform 加入 sys.path 后直接导入其模型，保证表名、
 列名与原项目一致；后台只读取 Base.metadata 做表结构元数据，运行时
 会根据实际数据库列做裁剪（见 app/database.py）。
 """
@@ -39,7 +39,7 @@ try:
     )
 except ImportError as exc:  # pragma: no cover - 环境配置错误时给出明确提示
     raise RuntimeError(
-        "无法导入 ai-assistant-platform 的模型。"
+        "无法导入 PengYan-Enterprise-Training-Platform 的模型。"
         f"请检查 ADMIN_PROJECT_ROOT（当前为 {settings.project_root}）是否正确。"
     ) from exc
 

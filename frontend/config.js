@@ -33,7 +33,7 @@ const sessionStorageFallback = new Map();
 export function readLocal(key, fallback) {
   if (sessionStorageFallback.has(key)) return sessionStorageFallback.get(key) ?? fallback;
   try {
-    return JSON.parse(localStorage.getItem(`mabangzhi:${key}`)) ?? fallback;
+    return JSON.parse(localStorage.getItem(`pengyan:${key}`)) ?? fallback;
   } catch {
     return fallback;
   }
@@ -41,7 +41,7 @@ export function readLocal(key, fallback) {
 
 export function writeLocal(key, value) {
   try {
-    localStorage.setItem(`mabangzhi:${key}`, JSON.stringify(value));
+    localStorage.setItem(`pengyan:${key}`, JSON.stringify(value));
     sessionStorageFallback.delete(key);
     return true;
   } catch {
@@ -52,7 +52,7 @@ export function writeLocal(key, value) {
 
 export function removeLocal(key) {
   try {
-    localStorage.removeItem(`mabangzhi:${key}`);
+    localStorage.removeItem(`pengyan:${key}`);
     sessionStorageFallback.delete(key);
   } catch {
     sessionStorageFallback.set(key, null);

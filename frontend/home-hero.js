@@ -2,7 +2,7 @@ import { duration, layout, scenes } from "./hero-art.js";
 
 // A tab draws without replacement, including the original scene on its first visit.
 const sceneIds = Object.keys(scenes);
-const sceneKey = "mabangzhi:hero-scenes";
+const sceneKey = "pengyan:hero-scenes";
 
 export function pickScene(browser = window, random = Math.random) {
   let saved;

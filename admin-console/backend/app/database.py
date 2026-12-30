@@ -1,6 +1,6 @@
 """数据库连接与会话。
 
-- 直连原项目的 SQLite（默认 ai-assistant-platform/ai_assistant.db）；
+- 直连原项目的 SQLite（默认 PengYan-Enterprise-Training-Platform/ai_assistant.db）；
 - 通过 busy_timeout 缓解与原服务并发写入时的 database is locked；
 - 提供「实际存在的列」内省：原项目模型可能领先于本地库结构
   （例如当前库 practice_answer 表缺少 rubric_result 列），后台按实际列工作，

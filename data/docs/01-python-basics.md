@@ -8,7 +8,7 @@ Python 是动态类型语言：变量不需要声明类型，赋值时由对象�
 ```python
 age = 18            # int
 price = 9.9         # float
-name = "码帮智"      # str
+name = "鹏研企业技训智测平台"      # str
 is_vip = False      # bool
 nothing = None      # NoneType
 

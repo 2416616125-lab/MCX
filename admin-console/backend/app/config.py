@@ -1,6 +1,6 @@
 """后台服务配置。
 
-所有环境变量统一使用 ADMIN_ 前缀，避免与 ai-assistant-platform 自身的
+所有环境变量统一使用 ADMIN_ 前缀，避免与 PengYan-Enterprise-Training-Platform 自身的
 DATABASE_URL 等变量冲突。默认直连原项目的开发 SQLite 库。
 """
 
@@ -13,7 +13,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 
-# admin-console 位于 ai-assistant-platform 仓库内，默认项目根目录就是仓库根
+# admin-console 位于 PengYan-Enterprise-Training-Platform 仓库内，默认项目根目录就是仓库根
 # （即 backend/../.. 的父目录），不再硬编码某台机器的绝对路径。
 # 也可通过 ADMIN_PROJECT_ROOT 显式覆盖。
 DEFAULT_PROJECT_ROOT = Path(__file__).resolve().parents[3]
@@ -29,7 +29,7 @@ class Settings(BaseSettings):
         case_sensitive=False,
     )
 
-    app_name: str = "码帮智 · 后台管理系统"
+    app_name: str = "鹏研企业技训智测平台 · 后台管理系统"
     environment: str = "dev"
     host: str = "127.0.0.1"
     port: int = 8100

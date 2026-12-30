@@ -71,7 +71,7 @@ function renderCover(course, remote, referrerPolicy) {
   const title = course.title || "课程";
   const moduleName = title.match(/^第.+?模块(?=[:：])/u)?.[0];
   const part = title.match(/第.+?部分/u)?.[0];
-  const label = moduleName || part || course.job || course.direction || "码聪学";
+  const label = moduleName || part || course.job || course.direction || "鹏研智测";
   const cover = covers.get(course.id);
   const [subject, palette] = cover ?? [title, "gold"];
   const image = cover ? `course-objects/${course.id}.webp` : catalogArtwork(course.id)?.image ?? "chapter.svg";

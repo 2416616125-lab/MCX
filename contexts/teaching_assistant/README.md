@@ -206,7 +206,7 @@ python -m contexts.teaching_assistant.tools.eval_retrieval \
 
 ## 需求追踪
 
-接口字段以 `docs/api-contract.md` §2 为准。需求文档（码帮智 v1.0）只写到功能级，**§15.1 没有给助教接口路径**，
+接口字段以 `docs/api-contract.md` §2 为准。需求文档（鹏研企业技训智测平台 v1.0）只写到功能级，**§15.1 没有给助教接口路径**，
 下表是功能条目到实现的对应关系，验收时按此核对。
 
 | 需求 | 要求 | 实现位置 | 用例 |

@@ -36,10 +36,10 @@ async function submit() {
   <div class="login-page">
     <div class="login-card">
       <div class="login-brand">
-        <div class="brand-mark">码</div>
+        <div class="brand-mark">鹏</div>
         <div>
-          <h1>码帮智 · 后台管理系统</h1>
-          <p>教育智能体平台 · 运营管理端</p>
+          <h1>鹏研企业技训智测平台 · 后台管理系统</h1>
+          <p>鹏研企业技训智测平台 · 运营管理端</p>
         </div>
       </div>
 

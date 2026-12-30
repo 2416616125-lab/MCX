@@ -1,6 +1,6 @@
 const ORIGIN = "https://www.mbz-edu.cn";
 const COOKIE = "gj_token";
-const TAB_TOKEN = "mabangzhi:tab-token";
+const TAB_TOKEN = "pengyan:tab-token";
 const REMEMBER_SECONDS = 7 * 24 * 60 * 60;
 
 function rememberedToken() {
