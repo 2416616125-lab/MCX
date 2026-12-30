@@ -1,6 +1,6 @@
-# 码帮智 · 后台管理系统
+# 鹏研企业技训智测平台 · 后台管理系统
 
-为 `ai-assistant-platform`（码帮智教育智能体平台）适配的**独立后台管理系统**，
+为 `PengYan-Enterprise-Training-Platform`（鹏研企业技训智测平台）适配的**独立后台管理系统**，
 作为 `admin-console/` 子目录随主仓库分发。默认自动定位到仓库根目录，通过只读方式
 引用主项目的 SQLAlchemy 模型、直连同一个 `ai_assistant.db`，无需硬编码机器路径。
 
@@ -78,7 +78,7 @@ D:\code\ai-assistant-admin\
   - 默认路径：`D:\anaconda3\envs\assistant\python.exe`
   - 已包含 FastAPI / SQLAlchemy / pydantic-settings / uvicorn / pytest
 - Node.js：18+（当前验证使用 Node 24 / npm 11）
-- 原项目数据库：`D:\code\ai-assistant-platform\ai_assistant.db`
+- 原项目数据库：`D:\code\PengYan-Enterprise-Training-Platform\ai_assistant.db`
 
 ### 3.2 启动后端（端口 8100）
 
@@ -136,8 +136,8 @@ npm run build
 |---|---|---|
 | `ADMIN_HOST` | `127.0.0.1` | 监听地址 |
 | `ADMIN_PORT` | `8100` | 后端端口 |
-| `ADMIN_DATABASE_URL` | `sqlite:///D:/code/ai-assistant-platform/ai_assistant.db` | 直连的数据库 |
-| `ADMIN_PROJECT_ROOT` | `D:/code/ai-assistant-platform` | 只读引用模型的路径 |
+| `ADMIN_DATABASE_URL` | `sqlite:///D:/code/PengYan-Enterprise-Training-Platform/ai_assistant.db` | 直连的数据库 |
+| `ADMIN_PROJECT_ROOT` | `D:/code/PengYan-Enterprise-Training-Platform` | 只读引用模型的路径 |
 | `ADMIN_USERNAME` | `admin` | 管理员账号 |
 | `ADMIN_PASSWORD` | `admin123` | 管理员密码（建议修改） |
 | `ADMIN_TOKEN_SECRET` | 随机串 | 令牌签名密钥（上线必须修改） |

@@ -79,7 +79,7 @@ onMounted(load)
     <div class="page-heading">
       <div>
         <h2>运营概览</h2>
-        <p>码帮智教育智能体平台 · 教学、学员、售前数据总览</p>
+        <p>鹏研企业技训智测平台 · 教学、学员、售前数据总览</p>
       </div>
       <el-button :icon="Document" @click="load">刷新数据</el-button>
     </div>

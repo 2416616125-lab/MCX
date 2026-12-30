@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     )
 
     # ---- 应用 ----
-    app_name: str = "码帮智 · 教育智能体平台"
+    app_name: str = "鹏研企业技训智测平台"
     app_version: str = "1.1.0"
     environment: str = "dev"
     debug: bool = False

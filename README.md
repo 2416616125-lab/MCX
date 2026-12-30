@@ -1,4 +1,4 @@
-# 码帮智 · 教育智能体平台
+# 鹏研企业技训智测平台
 
 基于 **FastAPI + DDD 限界上下文 + 端口与适配器（六边形）** 的模块化单体。
 
@@ -16,7 +16,7 @@
 | 服务 | 地址 |
 |---|---|
 | 主后端 | `http://127.0.0.1:8000`（`/docs` 为 Swagger） |
-| 主前端（码聪学） | `http://127.0.0.1:5173` |
+| 主前端（鹏研企业技训智测平台） | `http://127.0.0.1:5173` |
 | 后台后端 | `http://127.0.0.1:8100` |
 | 后台前端（管理端） | `http://127.0.0.1:5174` |
 
@@ -114,7 +114,7 @@ python -m contexts.teaching_assistant.infrastructure.ingest
 ## 4. 目录
 
 ```
-ai-assistant-platform/
+PengYan-Enterprise-Training-Platform/
 ├── start-all.cmd      # 一键启动四个本地服务（双击）；Ctrl+C 统一停止
 ├── api/               # create_app、异常、健康检查、路由聚合（组长）
 ├── composition/       # 跨上下文组合根：出题/批改适配器 + 已购课程目录（组长）
@@ -124,7 +124,7 @@ ai-assistant-platform/
 ├── data/              # 课件、FAQ、课程树
 ├── scripts/           # start_all.py、preview_frontend.py、check_llm.py、seed_demo.py、check.cmd 等
 ├── docs/              # 契约与开发指南
-├── frontend/          # 原生 JS 静态课程平台（码聪学，8 个页面）
+├── frontend/          # 原生 JS 静态课程平台（鹏研企业技训智测平台，8 个页面）
 ├── admin-console/     # 独立后台管理系统（Vue3 + FastAPI 8100，直连同一 db，FR-025~035）
 └── tests/             # conftest + 领域测试 + 契约测试
 ```

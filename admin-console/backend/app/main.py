@@ -49,7 +49,7 @@ async def lifespan(_app: FastAPI):
 
 app = FastAPI(
     title=settings.app_name,
-    description="码帮智教育智能体平台 · 独立后台管理系统",
+    description="鹏研企业技训智测平台 · 独立后台管理系统",
     version="1.0.0",
     docs_url="/docs",
     redoc_url=None,

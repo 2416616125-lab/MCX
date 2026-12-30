@@ -2,7 +2,7 @@
 # 服务器部署目录只需本文件、deploy/ 与 .env；前端已打进 nginx 镜像。
 services:
   backend:
-    image: ${BACKEND_IMAGE:-ghcr.io/lgy27-jc/ai-assistant-platform/backend:latest}
+    image: ${BACKEND_IMAGE:-ghcr.io/2416616125-lab/pengyan-enterprise-training-platform/backend:latest}
     build:
       context: .
       dockerfile: Dockerfile
@@ -43,7 +43,7 @@ services:
     restart: unless-stopped
 
   nginx:
-    image: ${NGINX_IMAGE:-ghcr.io/lgy27-jc/ai-assistant-platform/nginx:latest}
+    image: ${NGINX_IMAGE:-ghcr.io/2416616125-lab/pengyan-enterprise-training-platform/nginx:latest}
     build:
       context: .
       dockerfile: deploy/nginx.Dockerfile

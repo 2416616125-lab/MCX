@@ -1,4 +1,4 @@
-"""测试使用独立的临时 SQLite，绝不触碰 ai-assistant-platform 的真实数据库。"""
+"""测试使用独立的临时 SQLite，绝不触碰 PengYan-Enterprise-Training-Platform 的真实数据库。"""
 
 from __future__ import annotations
 

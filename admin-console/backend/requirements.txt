@@ -1,4 +1,4 @@
-# 运行环境与 ai-assistant-platform 共用 conda 环境 assistant（Python 3.10）
+# 运行环境与 PengYan-Enterprise-Training-Platform 共用 conda 环境 assistant（Python 3.10）
 fastapi>=0.115
 uvicorn>=0.30
 SQLAlchemy>=2.0

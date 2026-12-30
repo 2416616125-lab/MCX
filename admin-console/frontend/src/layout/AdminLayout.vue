@@ -52,10 +52,10 @@ function handleCommand(command: string) {
   <div class="admin-shell">
     <aside class="admin-aside">
       <div class="admin-logo">
-        <div class="brand-mark">码</div>
+        <div class="brand-mark">鹏</div>
         <div class="brand-text">
-          <strong>码帮智 · 管理后台</strong>
-          <span>教育智能体平台</span>
+          <strong>鹏研智测 · 管理后台</strong>
+          <span>鹏研企业技训智测平台</span>
         </div>
       </div>
 

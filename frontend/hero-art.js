@@ -1,4 +1,4 @@
-// 码聪学 · 从草图到代码。屏幕和纸上草图共用同一时间轴，坐标对应 desk.webp 原始尺寸。
+// 鹏研企业技训智测平台 · 从草图到代码。屏幕和纸上草图共用同一时间轴，坐标对应 desk.webp 原始尺寸。
 const TAU = Math.PI * 2;
 export const duration = 12;
 const clamp = x => Math.max(0, Math.min(1, x));

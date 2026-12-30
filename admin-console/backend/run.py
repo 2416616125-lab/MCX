@@ -1,6 +1,6 @@
 """开发启动脚本：python run.py
 
-使用 ai-assistant-platform 的 conda 环境 assistant 运行即可：
+使用 PengYan-Enterprise-Training-Platform 的 conda 环境 assistant 运行即可：
   D:/anaconda3/envs/assistant/python.exe run.py
 """
 

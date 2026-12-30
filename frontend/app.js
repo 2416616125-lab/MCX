@@ -111,7 +111,7 @@ function syncNavigation(page) {
   if (page === highlightedPage) return;
   if (page === "home") consultation.introduce("home");
   highlightedPage = page;
-  document.title = `码聪学·${pageNames.get(page)}`;
+  document.title = `鹏研企业技训智测平台·${pageNames.get(page)}`;
   const section = isLanding(page) ? page : "center";
   for (const link of navigation) {
     if (link.hash === `#${section}`) link.setAttribute("aria-current", section === page ? "page" : "location");
